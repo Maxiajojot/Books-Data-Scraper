@@ -1,0 +1,39 @@
+2025-10-29T15:15:14.074Z
+Error: Unsupported database type: unknown
+    at Object.fetchSchemaJson (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\node_modules\@dbml\connector\dist\connectors\connector.js:22:19)
+    at connectionHandler (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\lib\cli\connector.js:24:51)
+    at Object.db2dbml (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\lib\cli\index.js:76:26)
+    at Object.<anonymous> (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\bin\db2dbml.js:4:19)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+
+2025-10-29T15:15:46.558Z
+Error: Unsupported database type: unknown
+    at Object.fetchSchemaJson (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\node_modules\@dbml\connector\dist\connectors\connector.js:22:19)
+    at connectionHandler (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\lib\cli\connector.js:24:51)
+    at Object.db2dbml (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\lib\cli\index.js:76:26)
+    at Object.<anonymous> (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\bin\db2dbml.js:4:19)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+
+2025-10-29T15:17:45.664Z
+Error: Unsupported database type: unknown
+    at Object.fetchSchemaJson (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\node_modules\@dbml\connector\dist\connectors\connector.js:22:19)
+    at connectionHandler (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\lib\cli\connector.js:24:51)
+    at Object.db2dbml (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\lib\cli\index.js:76:26)
+    at Object.<anonymous> (C:\Users\ASUS\AppData\Roaming\npm\node_modules\@dbml\cli\bin\db2dbml.js:4:19)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+
